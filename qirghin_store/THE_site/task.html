@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qirghin Store!</title>
+  <link rel="stylesheet" href="task.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="title-area">
+      <h1>Qirghin Ayaqqabi Dukani</h1>
+      <p>7/28 Qiymetler Ucun Qirghin Gedir!</p>
+    </div>
+  </header>
+
+  <section class="big">
+    <div class="big-image">
+      <img id="bigImg" src="https://t3.ftcdn.net/jpg/06/31/95/44/240_F_631954462_8g5iHtytRsqi8AOi2yuOqv4jbdk6y82S.jpg" alt="">
+    </div>
+  </section>
+
+  <main class="main-area">
+    <aside class="filter-box">
+      <h2>Filter</h2>
+      <label for="companyFilter">Company</label>
+      <select id="companyFilter">
+        <option value="all">All</option>
+        <option value="Nike">Nike</option>
+        <option value="Adidas">Adidas</option>
+        <option value="Puma">Puma</option>
+        <option value="New Balance">New Balance</option>
+        <option value="Reebok">Reebok</option>
+      </select>
+
+      <label for="priceFilter">Max price: <span id="priceText">250</span></label>
+      <input type="range" id="priceFilter" min="50" max="250" value="250">
+
+      <div class="cart-box"> Cart: <span id="cartCount">0</span> </div>
+      <div id="msg" class="msg"></div>
+    </aside>
+
+    <section class="shop-box">
+      <div class="shop-head">
+        <h2>Shop</h2>
+        <p id="showCount">0 shoes</p>
+      </div>
+      <div id="productList" class="product-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Contact Us</h3>
+      <p>Email: isaga8710@gmail.com</p>
+      <p>Phone: +994 50 425 55 90</p>
+    </div>
+    <div>
+      <h3>Address</h3>
+      <p>28 Mall</p>
+      <p>Baku, Azerbaijan</p>
+    </div>
+    <div>
+      <h3>Info</h3>
+      <p>Mon - Sunday: All day, Everyday!</p>
+    </div>
+  </footer>
+
+  <script src="task.js"></script>
+</body>
+</html>

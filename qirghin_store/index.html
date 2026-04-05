@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login / Sign Up</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="auth-box">
+    <div class="tab-buttons">
+      <button type="button" class="tab active" onclick="showForm('login')">Login</button>
+      <button type="button" class="tab" onclick="showForm('signup')">Sign Up</button>
+    </div>
+
+    <h2 id="formTitle">Login</h2>
+
+    <div id="loginForm">
+      <input type="text" id="loginUsername" placeholder="Username">
+      <input type="password" id="loginPassword" placeholder="Password">
+      <button type="button" onclick="login()">Login</button>
+    </div>
+
+    <div id="signupForm" style="display:none;">
+      <input type="text" id="signupUsername" placeholder="Username">
+      <input type="password" id="signupPassword" placeholder="Password">
+      <input type="password" id="signupConfirmPassword" placeholder="Confirm Password">
+      <button type="button" onclick="signup()">Sign Up</button>
+    </div>
+
+    <p id="error"></p>
+    <p id="success"></p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

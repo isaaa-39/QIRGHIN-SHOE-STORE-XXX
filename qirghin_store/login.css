@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  background-image: url("https://cdn.discordapp.com/attachments/1387775655789334558/1490327783103004682/image.png?ex=69d3a768&is=69d255e8&hm=4255583d264093eb11bca8f7979c280a12000155fcebe0d25c4897357fd5a587");
+  background-size: cover;        /* makes it fill the screen */
+  background-position: center;   /* centers the image */
+  background-repeat: no-repeat;  /* no tiling */
+  font-family: Arial, sans-serif;
+  display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.auth-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ddd;
+  color: #000;
+  font-weight: bold;
+}
+
+.tab.active {
+  background: linear-gradient(135deg, red, black);
+  color: white;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #111;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.auth-box button[type="button"] {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, red, black);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.auth-box button[type="button"]:hover {
+  opacity: 0.9;
+}
+
+#error {
+  color: red;
+  margin-top: 12px;
+}
+
+#success {
+  color: green;
+  margin-top: 12px;
+}
